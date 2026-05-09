@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Memory Card Game",
+    "slug": "memory-card-game",
+    "version": "1.0.0",
+    "platforms": ["ios", "android", "web"]
+  }
+}
